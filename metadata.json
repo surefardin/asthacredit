@@ -1,0 +1,6 @@
+{
+  "name": "Astha Credit — ডিজিটাল ঋণ ও কিস্তি ম্যানেজমেন্ট",
+  "description": "A secure, responsive banking-grade loan application, identity verification, installment tracking, payment history, and support portal in Bengali and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
